@@ -34,7 +34,7 @@ Once you are at the root of the project directory, move your CSV file to the `da
 Then use the following to see cumulative record counts:
 
 ```
-python loglens --file data/YourLog.csv
+python loglens.py --file data/YourLog.csv
 ```
 
 with `YourLog.csv` being replace by the actual name of your file
@@ -42,7 +42,7 @@ with `YourLog.csv` being replace by the actual name of your file
 Run this to see counts for a specific level
 
 ```
-python loglens --file data/YourLog.csv --level <TARGET_LEVEL>
+python loglens.py --file data/YourLog.csv --level <TARGET_LEVEL>
 ```
 
 with <TARGET_LEVEL> being replaced by one of INFO, WARN, and, ERROR. 
