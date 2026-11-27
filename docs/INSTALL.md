@@ -1,59 +1,74 @@
-# How to install LogLens and use it
+# LogLens Install and Setup
 
-This is a guide to installing LogLens. It is expected to run identically on all of Windows, MacOS, and Linux. 
+This guide walks you through downloading LogLens, finding the repository root, and running a test on the included sample file. For an overview of what LogLens does and how to use it with your own files, see the [README](../README.md).
 
 ## Requirements
 
 * Python 3.10 or newer
-* A file containing logs from your computer or a work system.
+* A terminal
+
+Since LogLens only uses the Python library, no other dependencies are needed.
+
+You do not need a log file of your own to complete this guide, because a sample file is included. 
 
 ## Downloading LogLens
 
-Navigaate to the front page of the GitHub repository for LogLens. Clicking on the green button labelled `Code` on the right side should open up a dropdown. Select the option titled `Download ZIP` and wait for the download to finish. 
+1. Go to the main page of the LogLens GitHub repository.
+2. Click the green **Code** button to open a dropdown menu.
+3. Select **Download ZIP** and wait for the download to finish.
+4. Extract the downloaded ZIP file.
 
-Extract the newly downloaded file and navigate to it in your terminal. Your path should end with `LogLens`. This is the root of the program, and should be where you run all further commands from.
+## Finding Repo Root
 
-It should resemble
-
+In your terminal, navigate to the extracted folder that contains `loglens.py` and a `data` folder. For example:
+ 
+```bash
+cd path/to/extracted-folder
 ```
-\path\to\LogLens>
-```
+ 
+Replace `path/to/extracted-folder` with the location of the folder on your computer. This folder is the **repository root**. Run all further commands from here.
+
+## Python command check
+
+The commands in this guide use `python`. On some computers, the Python command is `python3` or `py` instead. Use whichever command starts Python 3.10 or newer on your computer.
 
 ## Running a check
 
-There should be a CSV file titled `sample_log.csv` in the data folder of the project directory (`path\to\LogLens\data`). Notice, it has columns titled `timestamp`, `level`, and `message`. Any CSV you wish to run must also have the same headers to work correctly. 
-
-Run this on the sample file as a check:
-
-```
+The `data` folder contains a sample file named `sample_logs.csv`. It has the column headers `timestamp`, `level`, and `message`. Any CSV you use with LogLens must have these same headers.
+ 
+### Count all records
+ 
+```bash
 python loglens.py --file data/sample_logs.csv
 ```
-
-The output should be:
-```
+ 
+Expected output:
+ 
+```text
 Records matching ALL: 6
 ```
-
-Input a log level if you wish to as an argument. You may use any one of INFO, WARN, and ERROR in the following way:
-  
-```
+ 
+### Count records at one level
+ 
+Add the optional `--level` argument with one of `INFO`, `WARN`, or `ERROR` (uppercase):
+ 
+```bash
 python loglens.py --file data/sample_logs.csv --level ERROR
 ```
-
-The output should be:
-```
+ 
+Expected output:
+ 
+```text
 Records matching ERROR: 2
 ```
-
-Depending on your setup, you might need use a variation of `python` such as `py` or `python3` to make these commands work. 
-
-In case of further help with the program itself, try running:
-
+ 
+If your output matches, LogLens is ready to use. To see all available options, run:
+ 
+```bash
+python loglens.py --help
 ```
-python loglend.py --help
-```
-
-or equivalent.
+ 
+To run LogLens on your own files, see [Using LogLens](../README.md#using-loglens) in the README.
 
 ## Troubleshooting
  
