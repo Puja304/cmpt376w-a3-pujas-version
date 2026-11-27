@@ -79,4 +79,4 @@ To run LogLens on your own files, see [Using LogLens](../README.md#using-loglens
 | LogLens cannot find your CSV file | Check that the path after `--file` is correct relative to the repository root and that the file name is spelled correctly (for example, `sample_logs.csv`). |
 | LogLens reports a problem with the CSV | Check that the column headers are exactly `timestamp`, `level`, and `message`, and that every level is `INFO`, `WARN`, or `ERROR` in uppercase. |
 
-If none of these steps solve the problem, see [Getting help](../README.md#getting-help) in the README.
+If none of these steps solve the problem, see [Getting Help](../README.md#getting-help) in the README.
