@@ -11,7 +11,7 @@ LogLens runs entirely on your computer. It reads your CSV file but does not chan
 - Python 3.10 or newer
 - A terminal
 
-## Getting started
+## Getting Started
 
 1. Download the files from this repository as a ZIP file and extract its contents.
 2. In your terminal, navigate to the extracted folder that contains `loglens.py`. This folder is the **repository root**. Run all LogLens commands from here.
@@ -19,7 +19,7 @@ LogLens runs entirely on your computer. It reads your CSV file but does not chan
 
 For step-by-step setup instructions and a test run using the included sample data, see the [Installation Guide](docs/INSTALL.md). 
 
-## Input format
+## Input Format
 
 The program takes in CSV files as inputs. Each CSV must have the following: 
 - Columns titled  `timestamp`, `level`, and `message` exactly
@@ -49,7 +49,7 @@ with <TARGET_LEVEL> being replaced by one of `INFO`, `WARN`, and, `ERROR`.
 
 The software scans your log, counts all records or those of the level you specify, and prints the output to the terminal. Since it doesn't edit or upload the files, it is safe to run on sensitive files such as production logs as well. 
 
-## Getting help
+## Getting Help
  
 If LogLens does not run as expected, first check the [troubleshooting section](docs/INSTALL.md#troubleshooting) of the Installation Guide.
  
