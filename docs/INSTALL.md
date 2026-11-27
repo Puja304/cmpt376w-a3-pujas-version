@@ -18,7 +18,7 @@ You do not need a log file of your own to complete this guide, because a sample 
 3. Select **Download ZIP** and wait for the download to finish.
 4. Extract the downloaded ZIP file.
 
-## Finding Repo Root
+## Finding Repository Root
 
 In your terminal, navigate to the extracted folder that contains `loglens.py` and a `data` folder. For example:
  
@@ -28,11 +28,11 @@ cd path/to/extracted-folder
  
 Replace `path/to/extracted-folder` with the location of the folder on your computer. This folder is the **repository root**. Run all further commands from here.
 
-## Python command check
+## Python Command Check
 
 The commands in this guide use `python`. On some computers, the Python command is `python3` or `py` instead. Use whichever command starts Python 3.10 or newer on your computer.
 
-## Running a check
+## Running a Check
 
 The `data` folder contains a sample file named `sample_logs.csv`. It has the column headers `timestamp`, `level`, and `message`. Any CSV you use with LogLens must have these same headers.
  
@@ -75,7 +75,7 @@ To run LogLens on your own files, see [Using LogLens](../README.md#using-loglens
 | Problem | What to check |
 | --- | --- |
 | The `python` command is not recognized | Try `python3` or `py` instead. Make sure Python 3.10 or newer is installed. |
-| The terminal cannot find `loglens.py` | You are not in the repository root. Go to the folder that contains `loglens.py` (see [Finding Repo Root](#finding-repo-root)). |
+| The terminal cannot find `loglens.py` | You are not in the repository root. Go to the folder that contains `loglens.py` (see [Finding Repository Root](#finding-repository-root)). |
 | LogLens cannot find your CSV file | Check that the path after `--file` is correct relative to the repository root and that the file name is spelled correctly (for example, `sample_logs.csv`). |
 | LogLens reports a problem with the CSV | Check that the column headers are exactly `timestamp`, `level`, and `message`, and that every level is `INFO`, `WARN`, or `ERROR` in uppercase. |
 
