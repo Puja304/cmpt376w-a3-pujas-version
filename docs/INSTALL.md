@@ -1,31 +1,36 @@
 # How to install LogLens and use it
 
-These instructions are for everyone. They should work the same way on every machine, so read through them and do what they say.
+This is a guide to installing LogLens and ensuring it works as intended. It is expected to run identically on all of Windows, MacOS, and Linux. 
 
-## Things you need
+## Requirements
 
-* Python 3.8 or newer, plus pip.
-* A network connection so LogLens can upload your files for checking.
+* Python 3.10 or newer
 * A file containing logs from your computer or a work system.
 
-## Getting the program
+## Downloading LogLens
 
-Get LogLens from the GitHub website. Look for the green button and download a ZIP. Then extract it. Make sure you are in the right place in the terminal, because you will need that later. Once everything is done, you can install it.
+Navigaate to the front page of the GitHub repository for LogLens. Clicking on the green button labelled "Code" on the right side should open up a dropdown. Select the option titled "Download ZIP" and wait for the download to finish. 
 
-Run this command:
-
-pip install loglens
-
-Then move on to the next step.
+Extract the newly downloaded file and navigate to it in your terminal. Your path should end with "LogLens". This is the root of the program, and should be where you run all further commands from.
 
 ## Running a check
 
-First, take a CSV file from your logging system and put it in the project directory. It needs the columns `date`, `severity`, and `details` or the tool might fail. Running it is easy:
+There should be a CSV files titled "sample_log.csv" in the data folder of the project directory. Notice, it has columns titled "timestamp", "level", and "message". Any CSV you wish to run must also have the same headers to work. 
 
-python loglens.py data/sample_logs.csv
+Run this on the sample file as a check:
 
-For your own files, type `python loglens.py --file /Users/alex/Desktop/system-log.csv --level error`. This will print results when the analysis is over. You can find the example data in the project somewhere.
+  python loglens.py --file data/sample_logs.csv
 
-## Problems and fixes
+The output should be:
+  ALL 6
 
-If you see a "file not found" error, reinstall Python and try again. If the software complains about the CSV, there might be something wrong with your system. If none of this works, open a public GitHub issue and attach your entire original CSV so the team can investigate. Please do not waste the maintainers' time with problems caused by skipped steps.
+Input a log level if you wish to as an argument. You may use any one of INFO, WARN, and ERROR in the following way:
+  
+   python loglens.py --file data/sample_logs.csv --level ERROR
+
+The output should be:
+  ERROR 2
+
+## Problems
+
+If you see a "file not found" error, make sure the file path you provide is correct relative to the root of the project directory you are running the program from. If the software complains about the CSV, verify the CSV you are attempting to process has the expected column headers and level types.. If none of this works, open a private GitHub issue describing your CSV's fields and value types and the team can help you. 
