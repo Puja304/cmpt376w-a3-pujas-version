@@ -63,7 +63,3 @@ or equivalent.
 | The terminal cannot find `loglens.py` | You are not in the repository root. Go to the folder that contains `loglens.py` (see [Step 2](#step-2-go-to-the-repository-root)). |
 | LogLens cannot find your CSV file | Check that the path after `--file` is correct relative to the repository root and that the file name is spelled correctly (for example, `sample_logs.csv`). |
 | LogLens reports a problem with the CSV | Check that the column headers are exactly `timestamp`, `level`, and `message`, and that every level is `INFO`, `WARN`, or `ERROR` in uppercase. |
- 
-### Reporting a problem
- 
-If none of these steps solve the problem, open a GitHub issue in this repository. GitHub issues are public, so **do not attach your real log files or paste private or sensitive data.** Instead, describe the command you ran, the error message you received, and your Python version, and include a small example CSV with made-up data that reproduces the problem.
