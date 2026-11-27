@@ -7,7 +7,7 @@ This guide walks you through downloading LogLens, finding the repository root, a
 * Python 3.10 or newer
 * A terminal
 
-Since LogLens only uses the Python library, no other dependencies are needed.
+Since LogLens only uses the Python standard library, no other dependencies are needed.
 
 You do not need a log file of your own to complete this guide, because a sample file is included. 
 
@@ -75,6 +75,8 @@ To run LogLens on your own files, see [Using LogLens](../README.md#using-loglens
 | Problem | What to check |
 | --- | --- |
 | The `python` command is not recognized | Try `python3` or `py` instead. Make sure Python 3.10 or newer is installed. |
-| The terminal cannot find `loglens.py` | You are not in the repository root. Go to the folder that contains `loglens.py` (see [Step 2](#step-2-go-to-the-repository-root)). |
+| The terminal cannot find `loglens.py` | You are not in the repository root. Go to the folder that contains `loglens.py` (see [Finding Repo Root](#finding-repo-root)). |
 | LogLens cannot find your CSV file | Check that the path after `--file` is correct relative to the repository root and that the file name is spelled correctly (for example, `sample_logs.csv`). |
 | LogLens reports a problem with the CSV | Check that the column headers are exactly `timestamp`, `level`, and `message`, and that every level is `INFO`, `WARN`, or `ERROR` in uppercase. |
+
+If none of these steps solve the problem, see [Getting help](../README.md#getting-help) in the README.
